@@ -1,0 +1,149 @@
+{
+  "schema_version": 1,
+  "goal": "Reopen an order draft and verify the saved reference",
+  "case_id": "draft-f5-v0-regression",
+  "scenario": {
+    "workflow": "draft",
+    "family": 5,
+    "variant": 0,
+    "faulty": true
+  },
+  "policy": "neural",
+  "backend": "simulator",
+  "budget": 8,
+  "model_sha256": "44955e8288481c9c0080d9940031b9b928b18b7de8b17974ff19a678bfb064e1",
+  "created_utc": "2026-11-27T08:50:43.555418+00:00",
+  "reproduced": true,
+  "outcome": "regression",
+  "detail": "Unexpected values: reference.",
+  "expected": {
+    "reference": "DEMO-742",
+    "status": "Draft"
+  },
+  "actual": {
+    "reference": "",
+    "status": "Draft"
+  },
+  "trace": [
+    {
+      "ordinal": 1,
+      "screen": "orders",
+      "state": "a6faadc8756ab69cdb77a3c66d8866d08b6c883d6b84a8b6889561fc12c02671",
+      "intent": "new create add order",
+      "action": {
+        "key": "control-87",
+        "label": "Start an order",
+        "area": "Order actions",
+        "kind": "click",
+        "value": ""
+      },
+      "input": "",
+      "ranking": [
+        {
+          "label": "Start an order",
+          "score": 6.56058
+        },
+        {
+          "label": "Review order #108",
+          "score": -2.29369
+        },
+        {
+          "label": "Search previous orders",
+          "score": -9.98015
+        },
+        {
+          "label": "Draft order guide",
+          "score": -10.90323
+        }
+      ]
+    },
+    {
+      "ordinal": 2,
+      "screen": "draft-editor",
+      "state": "e7be6f9b55581f9ddc25dc6a0880dacd9f462ab4e449cefb4649e396532a5576",
+      "intent": "reference customer order",
+      "action": {
+        "key": "control-89",
+        "label": "Customer PO reference",
+        "area": "Order actions",
+        "kind": "fill",
+        "value": ""
+      },
+      "input": "DEMO-742",
+      "ranking": [
+        {
+          "label": "Customer PO reference",
+          "score": 9.57066
+        }
+      ]
+    },
+    {
+      "ordinal": 3,
+      "screen": "draft-editor",
+      "state": "da401630d271ae0e93cbbd84a5398f541bbd0c6efda8e044e9aa58f2d51f7907",
+      "intent": "save keep draft",
+      "action": {
+        "key": "control-90",
+        "label": "Store order draft",
+        "area": "Order actions",
+        "kind": "click",
+        "value": ""
+      },
+      "input": "",
+      "ranking": [
+        {
+          "label": "Store order draft",
+          "score": 12.66096
+        },
+        {
+          "label": "Draft order guide",
+          "score": 0.29706
+        },
+        {
+          "label": "Send for fulfillment",
+          "score": -11.31061
+        },
+        {
+          "label": "Return to orders",
+          "score": -12.20993
+        },
+        {
+          "label": "Search previous orders",
+          "score": -14.94781
+        }
+      ]
+    },
+    {
+      "ordinal": 4,
+      "screen": "draft-saved",
+      "state": "f19075df3c743eee63f15ad140b08891164158ff3fa76974807d272bc5299c77",
+      "intent": "reopen view open draft",
+      "action": {
+        "key": "control-91",
+        "label": "Resume saved draft",
+        "area": "Order actions",
+        "kind": "click",
+        "value": ""
+      },
+      "input": "",
+      "ranking": [
+        {
+          "label": "Resume saved draft",
+          "score": 7.18884
+        },
+        {
+          "label": "Draft order guide",
+          "score": -4.13226
+        },
+        {
+          "label": "Return to orders",
+          "score": -13.78617
+        },
+        {
+          "label": "Search previous orders",
+          "score": -20.09609
+        }
+      ]
+    }
+  ]
+}

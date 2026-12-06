@@ -1,0 +1,30 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Orchard Supply - local website",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "flowprobe.portal",
+      "args": [
+        "--open"
+      ],
+      "console": "integratedTerminal",
+      "cwd": "${workspaceFolder}"
+    },
+    {
+      "name": "FlowProbe - testing workspace",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "streamlit",
+      "args": [
+        "run",
+        "dashboard.py",
+        "--server.address=127.0.0.1",
+        "--server.port=8501"
+      ],
+      "console": "integratedTerminal",
+      "cwd": "${workspaceFolder}"
+    }
+  ]
+}

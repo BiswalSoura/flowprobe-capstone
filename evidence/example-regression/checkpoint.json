@@ -1,0 +1,30 @@
+{
+  "screen": "draft-detail",
+  "fields": {
+    "reference": "",
+    "status": "Draft"
+  },
+  "actions": [
+    {
+      "key": "utility-guide",
+      "label": "Draft order guide",
+      "area": "Help and lookup",
+      "kind": "click",
+      "value": ""
+    },
+    {
+      "key": "utility-lookup",
+      "label": "Search previous orders",
+      "area": "Help and lookup",
+      "kind": "click",
+      "value": ""
+    },
+    {
+      "key": "utility-back",
+      "label": "Return to orders",
+      "area": "Page navigation",
+      "kind": "click",
+      "value": ""
+    }
+  ]
+}

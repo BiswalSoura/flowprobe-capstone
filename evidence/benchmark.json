@@ -1,0 +1,3579 @@
+{
+  "held_out_families": [
+    5,
+    6
+  ],
+  "variants_per_family": 3,
+  "budgets": {
+    "4": {
+      "recorded": {
+        "overall": {
+          "cases": 48,
+          "faulty_cases": 24,
+          "clean_cases": 24,
+          "regressions_detected": 0,
+          "clean_false_reports": 0,
+          "clean_passes": 0,
+          "inconclusive": 48,
+          "replayed_reports": 0,
+          "reports": 0,
+          "mean_actions_to_detection": null
+        },
+        "by_workflow": {
+          "draft": {
+            "cases": 12,
+            "faulty_cases": 6,
+            "clean_cases": 6,
+            "regressions_detected": 0,
+            "clean_false_reports": 0,
+            "clean_passes": 0,
+            "inconclusive": 12,
+            "replayed_reports": 0,
+            "reports": 0,
+            "mean_actions_to_detection": null
+          },
+          "hold": {
+            "cases": 12,
+            "faulty_cases": 6,
+            "clean_cases": 6,
+            "regressions_detected": 0,
+            "clean_false_reports": 0,
+            "clean_passes": 0,
+            "inconclusive": 12,
+            "replayed_reports": 0,
+            "reports": 0,
+            "mean_actions_to_detection": null
+          },
+          "quantity": {
+            "cases": 12,
+            "faulty_cases": 6,
+            "clean_cases": 6,
+            "regressions_detected": 0,
+            "clean_false_reports": 0,
+            "clean_passes": 0,
+            "inconclusive": 12,
+            "replayed_reports": 0,
+            "reports": 0,
+            "mean_actions_to_detection": null
+          },
+          "validation": {
+            "cases": 12,
+            "faulty_cases": 6,
+            "clean_cases": 6,
+            "regressions_detected": 0,
+            "clean_false_reports": 0,
+            "clean_passes": 0,
+            "inconclusive": 12,
+            "replayed_reports": 0,
+            "reports": 0,
+            "mean_actions_to_detection": null
+          }
+        },
+        "trials": [
+          {
+            "scenario": {
+              "workflow": "draft",
+              "family": 5,
+              "variant": 0,
+              "faulty": false
+            },
+            "outcome": "inconclusive",
+            "actions": 0,
+            "replayed": null
+          },
+          {
+            "scenario": {
+              "workflow": "draft",
+              "family": 5,
+              "variant": 0,
+              "faulty": true
+            },
+            "outcome": "inconclusive",
+            "actions": 0,
+            "replayed": null
+          },
+          {
+            "scenario": {
+              "workflow": "draft",
+              "family": 5,
+              "variant": 1,
+              "faulty": false
+            },
+            "outcome": "inconclusive",
+            "actions": 0,
+            "replayed": null
+          },
+          {
+            "scenario": {
+              "workflow": "draft",
+              "family": 5,
+              "variant": 1,
+              "faulty": true
+            },
+            "outcome": "inconclusive",
+            "actions": 0,
+            "replayed": null
+          },
+          {
+            "scenario": {
+              "workflow": "draft",
+              "family": 5,
+              "variant": 2,
+              "faulty": false
+            },
+            "outcome": "inconclusive",
+            "actions": 0,
+            "replayed": null
+          },
+          {
+            "scenario": {
+              "workflow": "draft",
+              "family": 5,
+              "variant": 2,
+              "faulty": true
+            },
+            "outcome": "inconclusive",
+            "actions": 0,
+            "replayed": null
+          },
+          {
+            "scenario": {
+              "workflow": "hold",
+              "family": 5,
+              "variant": 0,
+              "faulty": false
+            },
+            "outcome": "inconclusive",
+            "actions": 0,
+            "replayed": null
+          },
+          {
+            "scenario": {
+              "workflow": "hold",
+              "family": 5,
+              "variant": 0,
+              "faulty": true
+            },
+            "outcome": "inconclusive",
+            "actions": 0,
+            "replayed": null
+          },
+          {
+            "scenario": {
+              "workflow": "hold",
+              "family": 5,
+              "variant": 1,
+              "faulty": false
+            },
+            "outcome": "inconclusive",
+            "actions": 0,
+            "replayed": null
+          },
+          {
+            "scenario": {
+              "workflow": "hold",
+              "family": 5,
+              "variant": 1,
+              "faulty": true
+            },
+            "outcome": "inconclusive",
+            "actions": 0,
+            "replayed": null
+          },
+          {
+            "scenario": {
+              "workflow": "hold",
+              "family": 5,
+              "variant": 2,
+              "faulty": false
+            },
+            "outcome": "inconclusive",
+            "actions": 0,
+            "replayed": null
+          },
+          {
+            "scenario": {
+              "workflow": "hold",
+              "family": 5,
+              "variant": 2,
+              "faulty": true
+            },
+            "outcome": "inconclusive",
+            "actions": 0,
+            "replayed": null
+          },
+          {
+            "scenario": {
+              "workflow": "quantity",
+              "family": 5,
+              "variant": 0,
+              "faulty": false
+            },
+            "outcome": "inconclusive",
+            "actions": 0,
+            "replayed": null
+          },
+          {
+            "scenario": {
+              "workflow": "quantity",
+              "family": 5,
+              "variant": 0,
+              "faulty": true
+            },
+            "outcome": "inconclusive",
+            "actions": 0,
+            "replayed": null
+          },
+          {
+            "scenario": {
+              "workflow": "quantity",
+              "family": 5,
+              "variant": 1,
+              "faulty": false
+            },
+            "outcome": "inconclusive",
+            "actions": 0,
+            "replayed": null
+          },
+          {
+            "scenario": {
+              "workflow": "quantity",
+              "family": 5,
+              "variant": 1,
+              "faulty": true
+            },
+            "outcome": "inconclusive",
+            "actions": 0,
+            "replayed": null
+          },
+          {
+            "scenario": {
+              "workflow": "quantity",
+              "family": 5,
+              "variant": 2,
+              "faulty": false
+            },
+            "outcome": "inconclusive",
+            "actions": 0,
+            "replayed": null
+          },
+          {
+            "scenario": {
+              "workflow": "quantity",
+              "family": 5,
+              "variant": 2,
+              "faulty": true
+            },
+            "outcome": "inconclusive",
+            "actions": 0,
+            "replayed": null
+          },
+          {
+            "scenario": {
+              "workflow": "validation",
+              "family": 5,
+              "variant": 0,
+              "faulty": false
+            },
+            "outcome": "inconclusive",
+            "actions": 0,
+            "replayed": null
+          },
+          {
+            "scenario": {
+              "workflow": "validation",
+              "family": 5,
+              "variant": 0,
+              "faulty": true
+            },
+            "outcome": "inconclusive",
+            "actions": 0,
+            "replayed": null
+          },
+          {
+            "scenario": {
+              "workflow": "validation",
+              "family": 5,
+              "variant": 1,
+              "faulty": false
+            },
+            "outcome": "inconclusive",
+            "actions": 0,
+            "replayed": null
+          },
+          {
+            "scenario": {
+              "workflow": "validation",
+              "family": 5,
+              "variant": 1,
+              "faulty": true
+            },
+            "outcome": "inconclusive",
+            "actions": 0,
+            "replayed": null
+          },
+          {
+            "scenario": {
+              "workflow": "validation",
+              "family": 5,
+              "variant": 2,
+              "faulty": false
+            },
+            "outcome": "inconclusive",
+            "actions": 0,
+            "replayed": null
+          },
+          {
+            "scenario": {
+              "workflow": "validation",
+              "family": 5,
+              "variant": 2,
+              "faulty": true
+            },
+            "outcome": "inconclusive",
+            "actions": 0,
+            "replayed": null
+          },
+          {
+            "scenario": {
+              "workflow": "draft",
+              "family": 6,
+              "variant": 0,
+              "faulty": false
+            },
+            "outcome": "inconclusive",
+            "actions": 0,
+            "replayed": null
+          },
+          {
+            "scenario": {
+              "workflow": "draft",
+              "family": 6,
+              "variant": 0,
+              "faulty": true
+            },
+            "outcome": "inconclusive",
+            "actions": 0,
+            "replayed": null
+          },
+          {
+            "scenario": {
+              "workflow": "draft",
+              "family": 6,
+              "variant": 1,
+              "faulty": false
+            },
+            "outcome": "inconclusive",
+            "actions": 0,
+            "replayed": null
+          },
+          {
+            "scenario": {
+              "workflow": "draft",
+              "family": 6,
+              "variant": 1,
+              "faulty": true
+            },
+            "outcome": "inconclusive",
+            "actions": 0,
+            "replayed": null
+          },
+          {
+            "scenario": {
+              "workflow": "draft",
+              "family": 6,
+              "variant": 2,
+              "faulty": false
+            },
+            "outcome": "inconclusive",
+            "actions": 0,
+            "replayed": null
+          },
+          {
+            "scenario": {
+              "workflow": "draft",
+              "family": 6,
+              "variant": 2,
+              "faulty": true
+            },
+            "outcome": "inconclusive",
+            "actions": 0,
+            "replayed": null
+          },
+          {
+            "scenario": {
+              "workflow": "hold",
+              "family": 6,
+              "variant": 0,
+              "faulty": false
+            },
+            "outcome": "inconclusive",
+            "actions": 0,
+            "replayed": null
+          },
+          {
+            "scenario": {
+              "workflow": "hold",
+              "family": 6,
+              "variant": 0,
+              "faulty": true
+            },
+            "outcome": "inconclusive",
+            "actions": 0,
+            "replayed": null
+          },
+          {
+            "scenario": {
+              "workflow": "hold",
+              "family": 6,
+              "variant": 1,
+              "faulty": false
+            },
+            "outcome": "inconclusive",
+            "actions": 0,
+            "replayed": null
+          },
+          {
+            "scenario": {
+              "workflow": "hold",
+              "family": 6,
+              "variant": 1,
+              "faulty": true
+            },
+            "outcome": "inconclusive",
+            "actions": 0,
+            "replayed": null
+          },
+          {
+            "scenario": {
+              "workflow": "hold",
+              "family": 6,
+              "variant": 2,
+              "faulty": false
+            },
+            "outcome": "inconclusive",
+            "actions": 0,
+            "replayed": null
+          },
+          {
+            "scenario": {
+              "workflow": "hold",
+              "family": 6,
+              "variant": 2,
+              "faulty": true
+            },
+            "outcome": "inconclusive",
+            "actions": 0,
+            "replayed": null
+          },
+          {
+            "scenario": {
+              "workflow": "quantity",
+              "family": 6,
+              "variant": 0,
+              "faulty": false
+            },
+            "outcome": "inconclusive",
+            "actions": 0,
+            "replayed": null
+          },
+          {
+            "scenario": {
+              "workflow": "quantity",
+              "family": 6,
+              "variant": 0,
+              "faulty": true
+            },
+            "outcome": "inconclusive",
+            "actions": 0,
+            "replayed": null
+          },
+          {
+            "scenario": {
+              "workflow": "quantity",
+              "family": 6,
+              "variant": 1,
+              "faulty": false
+            },
+            "outcome": "inconclusive",
+            "actions": 0,
+            "replayed": null
+          },
+          {
+            "scenario": {
+              "workflow": "quantity",
+              "family": 6,
+              "variant": 1,
+              "faulty": true
+            },
+            "outcome": "inconclusive",
+            "actions": 0,
+            "replayed": null
+          },
+          {
+            "scenario": {
+              "workflow": "quantity",
+              "family": 6,
+              "variant": 2,
+              "faulty": false
+            },
+            "outcome": "inconclusive",
+            "actions": 0,
+            "replayed": null
+          },
+          {
+            "scenario": {
+              "workflow": "quantity",
+              "family": 6,
+              "variant": 2,
+              "faulty": true
+            },
+            "outcome": "inconclusive",
+            "actions": 0,
+            "replayed": null
+          },
+          {
+            "scenario": {
+              "workflow": "validation",
+              "family": 6,
+              "variant": 0,
+              "faulty": false
+            },
+            "outcome": "inconclusive",
+            "actions": 0,
+            "replayed": null
+          },
+          {
+            "scenario": {
+              "workflow": "validation",
+              "family": 6,
+              "variant": 0,
+              "faulty": true
+            },
+            "outcome": "inconclusive",
+            "actions": 0,
+            "replayed": null
+          },
+          {
+            "scenario": {
+              "workflow": "validation",
+              "family": 6,
+              "variant": 1,
+              "faulty": false
+            },
+            "outcome": "inconclusive",
+            "actions": 0,
+            "replayed": null
+          },
+          {
+            "scenario": {
+              "workflow": "validation",
+              "family": 6,
+              "variant": 1,
+              "faulty": true
+            },
+            "outcome": "inconclusive",
+            "actions": 0,
+            "replayed": null
+          },
+          {
+            "scenario": {
+              "workflow": "validation",
+              "family": 6,
+              "variant": 2,
+              "faulty": false
+            },
+            "outcome": "inconclusive",
+            "actions": 0,
+            "replayed": null
+          },
+          {
+            "scenario": {
+              "workflow": "validation",
+              "family": 6,
+              "variant": 2,
+              "faulty": true
+            },
+            "outcome": "inconclusive",
+            "actions": 0,
+            "replayed": null
+          }
+        ]
+      },
+      "rules": {
+        "overall": {
+          "cases": 48,
+          "faulty_cases": 24,
+          "clean_cases": 24,
+          "regressions_detected": 24,
+          "clean_false_reports": 0,
+          "clean_passes": 24,
+          "inconclusive": 0,
+          "replayed_reports": 24,
+          "reports": 24,
+          "mean_actions_to_detection": 3.5
+        },
+        "by_workflow": {
+          "draft": {
+            "cases": 12,
+            "faulty_cases": 6,
+            "clean_cases": 6,
+            "regressions_detected": 6,
+            "clean_false_reports": 0,
+            "clean_passes": 6,
+            "inconclusive": 0,
+            "replayed_reports": 6,
+            "reports": 6,
+            "mean_actions_to_detection": 4
+          },
+          "hold": {
+            "cases": 12,
+            "faulty_cases": 6,
+            "clean_cases": 6,
+            "regressions_detected": 6,
+            "clean_false_reports": 0,
+            "clean_passes": 6,
+            "inconclusive": 0,
+            "replayed_reports": 6,
+            "reports": 6,
+            "mean_actions_to_detection": 4
+          },
+          "quantity": {
+            "cases": 12,
+            "faulty_cases": 6,
+            "clean_cases": 6,
+            "regressions_detected": 6,
+            "clean_false_reports": 0,
+            "clean_passes": 6,
+            "inconclusive": 0,
+            "replayed_reports": 6,
+            "reports": 6,
+            "mean_actions_to_detection": 4
+          },
+          "validation": {
+            "cases": 12,
+            "faulty_cases": 6,
+            "clean_cases": 6,
+            "regressions_detected": 6,
+            "clean_false_reports": 0,
+            "clean_passes": 6,
+            "inconclusive": 0,
+            "replayed_reports": 6,
+            "reports": 6,
+            "mean_actions_to_detection": 2
+          }
+        },
+        "trials": [
+          {
+            "scenario": {
+              "workflow": "draft",
+              "family": 5,
+              "variant": 0,
+              "faulty": false
+            },
+            "outcome": "pass",
+            "actions": 4,
+            "replayed": null
+          },
+          {
+            "scenario": {
+              "workflow": "draft",
+              "family": 5,
+              "variant": 0,
+              "faulty": true
+            },
+            "outcome": "regression",
+            "actions": 4,
+            "replayed": true
+          },
+          {
+            "scenario": {
+              "workflow": "draft",
+              "family": 5,
+              "variant": 1,
+              "faulty": false
+            },
+            "outcome": "pass",
+            "actions": 4,
+            "replayed": null
+          },
+          {
+            "scenario": {
+              "workflow": "draft",
+              "family": 5,
+              "variant": 1,
+              "faulty": true
+            },
+            "outcome": "regression",
+            "actions": 4,
+            "replayed": true
+          },
+          {
+            "scenario": {
+              "workflow": "draft",
+              "family": 5,
+              "variant": 2,
+              "faulty": false
+            },
+            "outcome": "pass",
+            "actions": 4,
+            "replayed": null
+          },
+          {
+            "scenario": {
+              "workflow": "draft",
+              "family": 5,
+              "variant": 2,
+              "faulty": true
+            },
+            "outcome": "regression",
+            "actions": 4,
+            "replayed": true
+          },
+          {
+            "scenario": {
+              "workflow": "hold",
+              "family": 5,
+              "variant": 0,
+              "faulty": false
+            },
+            "outcome": "pass",
+            "actions": 4,
+            "replayed": null
+          },
+          {
+            "scenario": {
+              "workflow": "hold",
+              "family": 5,
+              "variant": 0,
+              "faulty": true
+            },
+            "outcome": "regression",
+            "actions": 4,
+            "replayed": true
+          },
+          {
+            "scenario": {
+              "workflow": "hold",
+              "family": 5,
+              "variant": 1,
+              "faulty": false
+            },
+            "outcome": "pass",
+            "actions": 4,
+            "replayed": null
+          },
+          {
+            "scenario": {
+              "workflow": "hold",
+              "family": 5,
+              "variant": 1,
+              "faulty": true
+            },
+            "outcome": "regression",
+            "actions": 4,
+            "replayed": true
+          },
+          {
+            "scenario": {
+              "workflow": "hold",
+              "family": 5,
+              "variant": 2,
+              "faulty": false
+            },
+            "outcome": "pass",
+            "actions": 4,
+            "replayed": null
+          },
+          {
+            "scenario": {
+              "workflow": "hold",
+              "family": 5,
+              "variant": 2,
+              "faulty": true
+            },
+            "outcome": "regression",
+            "actions": 4,
+            "replayed": true
+          },
+          {
+            "scenario": {
+              "workflow": "quantity",
+              "family": 5,
+              "variant": 0,
+              "faulty": false
+            },
+            "outcome": "pass",
+            "actions": 4,
+            "replayed": null
+          },
+          {
+            "scenario": {
+              "workflow": "quantity",
+              "family": 5,
+              "variant": 0,
+              "faulty": true
+            },
+            "outcome": "regression",
+            "actions": 4,
+            "replayed": true
+          },
+          {
+            "scenario": {
+              "workflow": "quantity",
+              "family": 5,
+              "variant": 1,
+              "faulty": false
+            },
+            "outcome": "pass",
+            "actions": 4,
+            "replayed": null
+          },
+          {
+            "scenario": {
+              "workflow": "quantity",
+              "family": 5,
+              "variant": 1,
+              "faulty": true
+            },
+            "outcome": "regression",
+            "actions": 4,
+            "replayed": true
+          },
+          {
+            "scenario": {
+              "workflow": "quantity",
+              "family": 5,
+              "variant": 2,
+              "faulty": false
+            },
+            "outcome": "pass",
+            "actions": 4,
+            "replayed": null
+          },
+          {
+            "scenario": {
+              "workflow": "quantity",
+              "family": 5,
+              "variant": 2,
+              "faulty": true
+            },
+            "outcome": "regression",
+            "actions": 4,
+            "replayed": true
+          },
+          {
+            "scenario": {
+              "workflow": "validation",
+              "family": 5,
+              "variant": 0,
+              "faulty": false
+            },
+            "outcome": "pass",
+            "actions": 2,
+            "replayed": null
+          },
+          {
+            "scenario": {
+              "workflow": "validation",
+              "family": 5,
+              "variant": 0,
+              "faulty": true
+            },
+            "outcome": "regression",
+            "actions": 2,
+            "replayed": true
+          },
+          {
+            "scenario": {
+              "workflow": "validation",
+              "family": 5,
+              "variant": 1,
+              "faulty": false
+            },
+            "outcome": "pass",
+            "actions": 2,
+            "replayed": null
+          },
+          {
+            "scenario": {
+              "workflow": "validation",
+              "family": 5,
+              "variant": 1,
+              "faulty": true
+            },
+            "outcome": "regression",
+            "actions": 2,
+            "replayed": true
+          },
+          {
+            "scenario": {
+              "workflow": "validation",
+              "family": 5,
+              "variant": 2,
+              "faulty": false
+            },
+            "outcome": "pass",
+            "actions": 2,
+            "replayed": null
+          },
+          {
+            "scenario": {
+              "workflow": "validation",
+              "family": 5,
+              "variant": 2,
+              "faulty": true
+            },
+            "outcome": "regression",
+            "actions": 2,
+            "replayed": true
+          },
+          {
+            "scenario": {
+              "workflow": "draft",
+              "family": 6,
+              "variant": 0,
+              "faulty": false
+            },
+            "outcome": "pass",
+            "actions": 4,
+            "replayed": null
+          },
+          {
+            "scenario": {
+              "workflow": "draft",
+              "family": 6,
+              "variant": 0,
+              "faulty": true
+            },
+            "outcome": "regression",
+            "actions": 4,
+            "replayed": true
+          },
+          {
+            "scenario": {
+              "workflow": "draft",
+              "family": 6,
+              "variant": 1,
+              "faulty": false
+            },
+            "outcome": "pass",
+            "actions": 4,
+            "replayed": null
+          },
+          {
+            "scenario": {
+              "workflow": "draft",
+              "family": 6,
+              "variant": 1,
+              "faulty": true
+            },
+            "outcome": "regression",
+            "actions": 4,
+            "replayed": true
+          },
+          {
+            "scenario": {
+              "workflow": "draft",
+              "family": 6,
+              "variant": 2,
+              "faulty": false
+            },
+            "outcome": "pass",
+            "actions": 4,
+            "replayed": null
+          },
+          {
+            "scenario": {
+              "workflow": "draft",
+              "family": 6,
+              "variant": 2,
+              "faulty": true
+            },
+            "outcome": "regression",
+            "actions": 4,
+            "replayed": true
+          },
+          {
+            "scenario": {
+              "workflow": "hold",
+              "family": 6,
+              "variant": 0,
+              "faulty": false
+            },
+            "outcome": "pass",
+            "actions": 4,
+            "replayed": null
+          },
+          {
+            "scenario": {
+              "workflow": "hold",
+              "family": 6,
+              "variant": 0,
+              "faulty": true
+            },
+            "outcome": "regression",
+            "actions": 4,
+            "replayed": true
+          },
+          {
+            "scenario": {
+              "workflow": "hold",
+              "family": 6,
+              "variant": 1,
+              "faulty": false
+            },
+            "outcome": "pass",
+            "actions": 4,
+            "replayed": null
+          },
+          {
+            "scenario": {
+              "workflow": "hold",
+              "family": 6,
+              "variant": 1,
+              "faulty": true
+            },
+            "outcome": "regression",
+            "actions": 4,
+            "replayed": true
+          },
+          {
+            "scenario": {
+              "workflow": "hold",
+              "family": 6,
+              "variant": 2,
+              "faulty": false
+            },
+            "outcome": "pass",
+            "actions": 4,
+            "replayed": null
+          },
+          {
+            "scenario": {
+              "workflow": "hold",
+              "family": 6,
+              "variant": 2,
+              "faulty": true
+            },
+            "outcome": "regression",
+            "actions": 4,
+            "replayed": true
+          },
+          {
+            "scenario": {
+              "workflow": "quantity",
+              "family": 6,
+              "variant": 0,
+              "faulty": false
+            },
+            "outcome": "pass",
+            "actions": 4,
+            "replayed": null
+          },
+          {
+            "scenario": {
+              "workflow": "quantity",
+              "family": 6,
+              "variant": 0,
+              "faulty": true
+            },
+            "outcome": "regression",
+            "actions": 4,
+            "replayed": true
+          },
+          {
+            "scenario": {
+              "workflow": "quantity",
+              "family": 6,
+              "variant": 1,
+              "faulty": false
+            },
+            "outcome": "pass",
+            "actions": 4,
+            "replayed": null
+          },
+          {
+            "scenario": {
+              "workflow": "quantity",
+              "family": 6,
+              "variant": 1,
+              "faulty": true
+            },
+            "outcome": "regression",
+            "actions": 4,
+            "replayed": true
+          },
+          {
+            "scenario": {
+              "workflow": "quantity",
+              "family": 6,
+              "variant": 2,
+              "faulty": false
+            },
+            "outcome": "pass",
+            "actions": 4,
+            "replayed": null
+          },
+          {
+            "scenario": {
+              "workflow": "quantity",
+              "family": 6,
+              "variant": 2,
+              "faulty": true
+            },
+            "outcome": "regression",
+            "actions": 4,
+            "replayed": true
+          },
+          {
+            "scenario": {
+              "workflow": "validation",
+              "family": 6,
+              "variant": 0,
+              "faulty": false
+            },
+            "outcome": "pass",
+            "actions": 2,
+            "replayed": null
+          },
+          {
+            "scenario": {
+              "workflow": "validation",
+              "family": 6,
+              "variant": 0,
+              "faulty": true
+            },
+            "outcome": "regression",
+            "actions": 2,
+            "replayed": true
+          },
+          {
+            "scenario": {
+              "workflow": "validation",
+              "family": 6,
+              "variant": 1,
+              "faulty": false
+            },
+            "outcome": "pass",
+            "actions": 2,
+            "replayed": null
+          },
+          {
+            "scenario": {
+              "workflow": "validation",
+              "family": 6,
+              "variant": 1,
+              "faulty": true
+            },
+            "outcome": "regression",
+            "actions": 2,
+            "replayed": true
+          },
+          {
+            "scenario": {
+              "workflow": "validation",
+              "family": 6,
+              "variant": 2,
+              "faulty": false
+            },
+            "outcome": "pass",
+            "actions": 2,
+            "replayed": null
+          },
+          {
+            "scenario": {
+              "workflow": "validation",
+              "family": 6,
+              "variant": 2,
+              "faulty": true
+            },
+            "outcome": "regression",
+            "actions": 2,
+            "replayed": true
+          }
+        ]
+      },
+      "neural": {
+        "overall": {
+          "cases": 48,
+          "faulty_cases": 24,
+          "clean_cases": 24,
+          "regressions_detected": 22,
+          "clean_false_reports": 0,
+          "clean_passes": 22,
+          "inconclusive": 4,
+          "replayed_reports": 22,
+          "reports": 22,
+          "mean_actions_to_detection": 3.4545454545454546
+        },
+        "by_workflow": {
+          "draft": {
+            "cases": 12,
+            "faulty_cases": 6,
+            "clean_cases": 6,
+            "regressions_detected": 4,
+            "clean_false_reports": 0,
+            "clean_passes": 4,
+            "inconclusive": 4,
+            "replayed_reports": 4,
+            "reports": 4,
+            "mean_actions_to_detection": 4
+          },
+          "hold": {
+            "cases": 12,
+            "faulty_cases": 6,
+            "clean_cases": 6,
+            "regressions_detected": 6,
+            "clean_false_reports": 0,
+            "clean_passes": 6,
+            "inconclusive": 0,
+            "replayed_reports": 6,
+            "reports": 6,
+            "mean_actions_to_detection": 4
+          },
+          "quantity": {
+            "cases": 12,
+            "faulty_cases": 6,
+            "clean_cases": 6,
+            "regressions_detected": 6,
+            "clean_false_reports": 0,
+            "clean_passes": 6,
+            "inconclusive": 0,
+            "replayed_reports": 6,
+            "reports": 6,
+            "mean_actions_to_detection": 4
+          },
+          "validation": {
+            "cases": 12,
+            "faulty_cases": 6,
+            "clean_cases": 6,
+            "regressions_detected": 6,
+            "clean_false_reports": 0,
+            "clean_passes": 6,
+            "inconclusive": 0,
+            "replayed_reports": 6,
+            "reports": 6,
+            "mean_actions_to_detection": 2
+          }
+        },
+        "trials": [
+          {
+            "scenario": {
+              "workflow": "draft",
+              "family": 5,
+              "variant": 0,
+              "faulty": false
+            },
+            "outcome": "pass",
+            "actions": 4,
+            "replayed": null
+          },
+          {
+            "scenario": {
+              "workflow": "draft",
+              "family": 5,
+              "variant": 0,
+              "faulty": true
+            },
+            "outcome": "regression",
+            "actions": 4,
+            "replayed": true
+          },
+          {
+            "scenario": {
+              "workflow": "draft",
+              "family": 5,
+              "variant": 1,
+              "faulty": false
+            },
+            "outcome": "pass",
+            "actions": 4,
+            "replayed": null
+          },
+          {
+            "scenario": {
+              "workflow": "draft",
+              "family": 5,
+              "variant": 1,
+              "faulty": true
+            },
+            "outcome": "regression",
+            "actions": 4,
+            "replayed": true
+          },
+          {
+            "scenario": {
+              "workflow": "draft",
+              "family": 5,
+              "variant": 2,
+              "faulty": false
+            },
+            "outcome": "pass",
+            "actions": 4,
+            "replayed": null
+          },
+          {
+            "scenario": {
+              "workflow": "draft",
+              "family": 5,
+              "variant": 2,
+              "faulty": true
+            },
+            "outcome": "regression",
+            "actions": 4,
+            "replayed": true
+          },
+          {
+            "scenario": {
+              "workflow": "hold",
+              "family": 5,
+              "variant": 0,
+              "faulty": false
+            },
+            "outcome": "pass",
+            "actions": 4,
+            "replayed": null
+          },
+          {
+            "scenario": {
+              "workflow": "hold",
+              "family": 5,
+              "variant": 0,
+              "faulty": true
+            },
+            "outcome": "regression",
+            "actions": 4,
+            "replayed": true
+          },
+          {
+            "scenario": {
+              "workflow": "hold",
+              "family": 5,
+              "variant": 1,
+              "faulty": false
+            },
+            "outcome": "pass",
+            "actions": 4,
+            "replayed": null
+          },
+          {
+            "scenario": {
+              "workflow": "hold",
+              "family": 5,
+              "variant": 1,
+              "faulty": true
+            },
+            "outcome": "regression",
+            "actions": 4,
+            "replayed": true
+          },
+          {
+            "scenario": {
+              "workflow": "hold",
+              "family": 5,
+              "variant": 2,
+              "faulty": false
+            },
+            "outcome": "pass",
+            "actions": 4,
+            "replayed": null
+          },
+          {
+            "scenario": {
+              "workflow": "hold",
+              "family": 5,
+              "variant": 2,
+              "faulty": true
+            },
+            "outcome": "regression",
+            "actions": 4,
+            "replayed": true
+          },
+          {
+            "scenario": {
+              "workflow": "quantity",
+              "family": 5,
+              "variant": 0,
+              "faulty": false
+            },
+            "outcome": "pass",
+            "actions": 4,
+            "replayed": null
+          },
+          {
+            "scenario": {
+              "workflow": "quantity",
+              "family": 5,
+              "variant": 0,
+              "faulty": true
+            },
+            "outcome": "regression",
+            "actions": 4,
+            "replayed": true
+          },
+          {
+            "scenario": {
+              "workflow": "quantity",
+              "family": 5,
+              "variant": 1,
+              "faulty": false
+            },
+            "outcome": "pass",
+            "actions": 4,
+            "replayed": null
+          },
+          {
+            "scenario": {
+              "workflow": "quantity",
+              "family": 5,
+              "variant": 1,
+              "faulty": true
+            },
+            "outcome": "regression",
+            "actions": 4,
+            "replayed": true
+          },
+          {
+            "scenario": {
+              "workflow": "quantity",
+              "family": 5,
+              "variant": 2,
+              "faulty": false
+            },
+            "outcome": "pass",
+            "actions": 4,
+            "replayed": null
+          },
+          {
+            "scenario": {
+              "workflow": "quantity",
+              "family": 5,
+              "variant": 2,
+              "faulty": true
+            },
+            "outcome": "regression",
+            "actions": 4,
+            "replayed": true
+          },
+          {
+            "scenario": {
+              "workflow": "validation",
+              "family": 5,
+              "variant": 0,
+              "faulty": false
+            },
+            "outcome": "pass",
+            "actions": 2,
+            "replayed": null
+          },
+          {
+            "scenario": {
+              "workflow": "validation",
+              "family": 5,
+              "variant": 0,
+              "faulty": true
+            },
+            "outcome": "regression",
+            "actions": 2,
+            "replayed": true
+          },
+          {
+            "scenario": {
+              "workflow": "validation",
+              "family": 5,
+              "variant": 1,
+              "faulty": false
+            },
+            "outcome": "pass",
+            "actions": 2,
+            "replayed": null
+          },
+          {
+            "scenario": {
+              "workflow": "validation",
+              "family": 5,
+              "variant": 1,
+              "faulty": true
+            },
+            "outcome": "regression",
+            "actions": 2,
+            "replayed": true
+          },
+          {
+            "scenario": {
+              "workflow": "validation",
+              "family": 5,
+              "variant": 2,
+              "faulty": false
+            },
+            "outcome": "pass",
+            "actions": 2,
+            "replayed": null
+          },
+          {
+            "scenario": {
+              "workflow": "validation",
+              "family": 5,
+              "variant": 2,
+              "faulty": true
+            },
+            "outcome": "regression",
+            "actions": 2,
+            "replayed": true
+          },
+          {
+            "scenario": {
+              "workflow": "draft",
+              "family": 6,
+              "variant": 0,
+              "faulty": false
+            },
+            "outcome": "inconclusive",
+            "actions": 4,
+            "replayed": null
+          },
+          {
+            "scenario": {
+              "workflow": "draft",
+              "family": 6,
+              "variant": 0,
+              "faulty": true
+            },
+            "outcome": "inconclusive",
+            "actions": 4,
+            "replayed": null
+          },
+          {
+            "scenario": {
+              "workflow": "draft",
+              "family": 6,
+              "variant": 1,
+              "faulty": false
+            },
+            "outcome": "pass",
+            "actions": 4,
+            "replayed": null
+          },
+          {
+            "scenario": {
+              "workflow": "draft",
+              "family": 6,
+              "variant": 1,
+              "faulty": true
+            },
+            "outcome": "regression",
+            "actions": 4,
+            "replayed": true
+          },
+          {
+            "scenario": {
+              "workflow": "draft",
+              "family": 6,
+              "variant": 2,
+              "faulty": false
+            },
+            "outcome": "inconclusive",
+            "actions": 4,
+            "replayed": null
+          },
+          {
+            "scenario": {
+              "workflow": "draft",
+              "family": 6,
+              "variant": 2,
+              "faulty": true
+            },
+            "outcome": "inconclusive",
+            "actions": 4,
+            "replayed": null
+          },
+          {
+            "scenario": {
+              "workflow": "hold",
+              "family": 6,
+              "variant": 0,
+              "faulty": false
+            },
+            "outcome": "pass",
+            "actions": 4,
+            "replayed": null
+          },
+          {
+            "scenario": {
+              "workflow": "hold",
+              "family": 6,
+              "variant": 0,
+              "faulty": true
+            },
+            "outcome": "regression",
+            "actions": 4,
+            "replayed": true
+          },
+          {
+            "scenario": {
+              "workflow": "hold",
+              "family": 6,
+              "variant": 1,
+              "faulty": false
+            },
+            "outcome": "pass",
+            "actions": 4,
+            "replayed": null
+          },
+          {
+            "scenario": {
+              "workflow": "hold",
+              "family": 6,
+              "variant": 1,
+              "faulty": true
+            },
+            "outcome": "regression",
+            "actions": 4,
+            "replayed": true
+          },
+          {
+            "scenario": {
+              "workflow": "hold",
+              "family": 6,
+              "variant": 2,
+              "faulty": false
+            },
+            "outcome": "pass",
+            "actions": 4,
+            "replayed": null
+          },
+          {
+            "scenario": {
+              "workflow": "hold",
+              "family": 6,
+              "variant": 2,
+              "faulty": true
+            },
+            "outcome": "regression",
+            "actions": 4,
+            "replayed": true
+          },
+          {
+            "scenario": {
+              "workflow": "quantity",
+              "family": 6,
+              "variant": 0,
+              "faulty": false
+            },
+            "outcome": "pass",
+            "actions": 4,
+            "replayed": null
+          },
+          {
+            "scenario": {
+              "workflow": "quantity",
+              "family": 6,
+              "variant": 0,
+              "faulty": true
+            },
+            "outcome": "regression",
+            "actions": 4,
+            "replayed": true
+          },
+          {
+            "scenario": {
+              "workflow": "quantity",
+              "family": 6,
+              "variant": 1,
+              "faulty": false
+            },
+            "outcome": "pass",
+            "actions": 4,
+            "replayed": null
+          },
+          {
+            "scenario": {
+              "workflow": "quantity",
+              "family": 6,
+              "variant": 1,
+              "faulty": true
+            },
+            "outcome": "regression",
+            "actions": 4,
+            "replayed": true
+          },
+          {
+            "scenario": {
+              "workflow": "quantity",
+              "family": 6,
+              "variant": 2,
+              "faulty": false
+            },
+            "outcome": "pass",
+            "actions": 4,
+            "replayed": null
+          },
+          {
+            "scenario": {
+              "workflow": "quantity",
+              "family": 6,
+              "variant": 2,
+              "faulty": true
+            },
+            "outcome": "regression",
+            "actions": 4,
+            "replayed": true
+          },
+          {
+            "scenario": {
+              "workflow": "validation",
+              "family": 6,
+              "variant": 0,
+              "faulty": false
+            },
+            "outcome": "pass",
+            "actions": 2,
+            "replayed": null
+          },
+          {
+            "scenario": {
+              "workflow": "validation",
+              "family": 6,
+              "variant": 0,
+              "faulty": true
+            },
+            "outcome": "regression",
+            "actions": 2,
+            "replayed": true
+          },
+          {
+            "scenario": {
+              "workflow": "validation",
+              "family": 6,
+              "variant": 1,
+              "faulty": false
+            },
+            "outcome": "pass",
+            "actions": 2,
+            "replayed": null
+          },
+          {
+            "scenario": {
+              "workflow": "validation",
+              "family": 6,
+              "variant": 1,
+              "faulty": true
+            },
+            "outcome": "regression",
+            "actions": 2,
+            "replayed": true
+          },
+          {
+            "scenario": {
+              "workflow": "validation",
+              "family": 6,
+              "variant": 2,
+              "faulty": false
+            },
+            "outcome": "pass",
+            "actions": 2,
+            "replayed": null
+          },
+          {
+            "scenario": {
+              "workflow": "validation",
+              "family": 6,
+              "variant": 2,
+              "faulty": true
+            },
+            "outcome": "regression",
+            "actions": 2,
+            "replayed": true
+          }
+        ]
+      }
+    },
+    "8": {
+      "recorded": {
+        "overall": {
+          "cases": 48,
+          "faulty_cases": 24,
+          "clean_cases": 24,
+          "regressions_detected": 0,
+          "clean_false_reports": 0,
+          "clean_passes": 0,
+          "inconclusive": 48,
+          "replayed_reports": 0,
+          "reports": 0,
+          "mean_actions_to_detection": null
+        },
+        "by_workflow": {
+          "draft": {
+            "cases": 12,
+            "faulty_cases": 6,
+            "clean_cases": 6,
+            "regressions_detected": 0,
+            "clean_false_reports": 0,
+            "clean_passes": 0,
+            "inconclusive": 12,
+            "replayed_reports": 0,
+            "reports": 0,
+            "mean_actions_to_detection": null
+          },
+          "hold": {
+            "cases": 12,
+            "faulty_cases": 6,
+            "clean_cases": 6,
+            "regressions_detected": 0,
+            "clean_false_reports": 0,
+            "clean_passes": 0,
+            "inconclusive": 12,
+            "replayed_reports": 0,
+            "reports": 0,
+            "mean_actions_to_detection": null
+          },
+          "quantity": {
+            "cases": 12,
+            "faulty_cases": 6,
+            "clean_cases": 6,
+            "regressions_detected": 0,
+            "clean_false_reports": 0,
+            "clean_passes": 0,
+            "inconclusive": 12,
+            "replayed_reports": 0,
+            "reports": 0,
+            "mean_actions_to_detection": null
+          },
+          "validation": {
+            "cases": 12,
+            "faulty_cases": 6,
+            "clean_cases": 6,
+            "regressions_detected": 0,
+            "clean_false_reports": 0,
+            "clean_passes": 0,
+            "inconclusive": 12,
+            "replayed_reports": 0,
+            "reports": 0,
+            "mean_actions_to_detection": null
+          }
+        },
+        "trials": [
+          {
+            "scenario": {
+              "workflow": "draft",
+              "family": 5,
+              "variant": 0,
+              "faulty": false
+            },
+            "outcome": "inconclusive",
+            "actions": 0,
+            "replayed": null
+          },
+          {
+            "scenario": {
+              "workflow": "draft",
+              "family": 5,
+              "variant": 0,
+              "faulty": true
+            },
+            "outcome": "inconclusive",
+            "actions": 0,
+            "replayed": null
+          },
+          {
+            "scenario": {
+              "workflow": "draft",
+              "family": 5,
+              "variant": 1,
+              "faulty": false
+            },
+            "outcome": "inconclusive",
+            "actions": 0,
+            "replayed": null
+          },
+          {
+            "scenario": {
+              "workflow": "draft",
+              "family": 5,
+              "variant": 1,
+              "faulty": true
+            },
+            "outcome": "inconclusive",
+            "actions": 0,
+            "replayed": null
+          },
+          {
+            "scenario": {
+              "workflow": "draft",
+              "family": 5,
+              "variant": 2,
+              "faulty": false
+            },
+            "outcome": "inconclusive",
+            "actions": 0,
+            "replayed": null
+          },
+          {
+            "scenario": {
+              "workflow": "draft",
+              "family": 5,
+              "variant": 2,
+              "faulty": true
+            },
+            "outcome": "inconclusive",
+            "actions": 0,
+            "replayed": null
+          },
+          {
+            "scenario": {
+              "workflow": "hold",
+              "family": 5,
+              "variant": 0,
+              "faulty": false
+            },
+            "outcome": "inconclusive",
+            "actions": 0,
+            "replayed": null
+          },
+          {
+            "scenario": {
+              "workflow": "hold",
+              "family": 5,
+              "variant": 0,
+              "faulty": true
+            },
+            "outcome": "inconclusive",
+            "actions": 0,
+            "replayed": null
+          },
+          {
+            "scenario": {
+              "workflow": "hold",
+              "family": 5,
+              "variant": 1,
+              "faulty": false
+            },
+            "outcome": "inconclusive",
+            "actions": 0,
+            "replayed": null
+          },
+          {
+            "scenario": {
+              "workflow": "hold",
+              "family": 5,
+              "variant": 1,
+              "faulty": true
+            },
+            "outcome": "inconclusive",
+            "actions": 0,
+            "replayed": null
+          },
+          {
+            "scenario": {
+              "workflow": "hold",
+              "family": 5,
+              "variant": 2,
+              "faulty": false
+            },
+            "outcome": "inconclusive",
+            "actions": 0,
+            "replayed": null
+          },
+          {
+            "scenario": {
+              "workflow": "hold",
+              "family": 5,
+              "variant": 2,
+              "faulty": true
+            },
+            "outcome": "inconclusive",
+            "actions": 0,
+            "replayed": null
+          },
+          {
+            "scenario": {
+              "workflow": "quantity",
+              "family": 5,
+              "variant": 0,
+              "faulty": false
+            },
+            "outcome": "inconclusive",
+            "actions": 0,
+            "replayed": null
+          },
+          {
+            "scenario": {
+              "workflow": "quantity",
+              "family": 5,
+              "variant": 0,
+              "faulty": true
+            },
+            "outcome": "inconclusive",
+            "actions": 0,
+            "replayed": null
+          },
+          {
+            "scenario": {
+              "workflow": "quantity",
+              "family": 5,
+              "variant": 1,
+              "faulty": false
+            },
+            "outcome": "inconclusive",
+            "actions": 0,
+            "replayed": null
+          },
+          {
+            "scenario": {
+              "workflow": "quantity",
+              "family": 5,
+              "variant": 1,
+              "faulty": true
+            },
+            "outcome": "inconclusive",
+            "actions": 0,
+            "replayed": null
+          },
+          {
+            "scenario": {
+              "workflow": "quantity",
+              "family": 5,
+              "variant": 2,
+              "faulty": false
+            },
+            "outcome": "inconclusive",
+            "actions": 0,
+            "replayed": null
+          },
+          {
+            "scenario": {
+              "workflow": "quantity",
+              "family": 5,
+              "variant": 2,
+              "faulty": true
+            },
+            "outcome": "inconclusive",
+            "actions": 0,
+            "replayed": null
+          },
+          {
+            "scenario": {
+              "workflow": "validation",
+              "family": 5,
+              "variant": 0,
+              "faulty": false
+            },
+            "outcome": "inconclusive",
+            "actions": 0,
+            "replayed": null
+          },
+          {
+            "scenario": {
+              "workflow": "validation",
+              "family": 5,
+              "variant": 0,
+              "faulty": true
+            },
+            "outcome": "inconclusive",
+            "actions": 0,
+            "replayed": null
+          },
+          {
+            "scenario": {
+              "workflow": "validation",
+              "family": 5,
+              "variant": 1,
+              "faulty": false
+            },
+            "outcome": "inconclusive",
+            "actions": 0,
+            "replayed": null
+          },
+          {
+            "scenario": {
+              "workflow": "validation",
+              "family": 5,
+              "variant": 1,
+              "faulty": true
+            },
+            "outcome": "inconclusive",
+            "actions": 0,
+            "replayed": null
+          },
+          {
+            "scenario": {
+              "workflow": "validation",
+              "family": 5,
+              "variant": 2,
+              "faulty": false
+            },
+            "outcome": "inconclusive",
+            "actions": 0,
+            "replayed": null
+          },
+          {
+            "scenario": {
+              "workflow": "validation",
+              "family": 5,
+              "variant": 2,
+              "faulty": true
+            },
+            "outcome": "inconclusive",
+            "actions": 0,
+            "replayed": null
+          },
+          {
+            "scenario": {
+              "workflow": "draft",
+              "family": 6,
+              "variant": 0,
+              "faulty": false
+            },
+            "outcome": "inconclusive",
+            "actions": 0,
+            "replayed": null
+          },
+          {
+            "scenario": {
+              "workflow": "draft",
+              "family": 6,
+              "variant": 0,
+              "faulty": true
+            },
+            "outcome": "inconclusive",
+            "actions": 0,
+            "replayed": null
+          },
+          {
+            "scenario": {
+              "workflow": "draft",
+              "family": 6,
+              "variant": 1,
+              "faulty": false
+            },
+            "outcome": "inconclusive",
+            "actions": 0,
+            "replayed": null
+          },
+          {
+            "scenario": {
+              "workflow": "draft",
+              "family": 6,
+              "variant": 1,
+              "faulty": true
+            },
+            "outcome": "inconclusive",
+            "actions": 0,
+            "replayed": null
+          },
+          {
+            "scenario": {
+              "workflow": "draft",
+              "family": 6,
+              "variant": 2,
+              "faulty": false
+            },
+            "outcome": "inconclusive",
+            "actions": 0,
+            "replayed": null
+          },
+          {
+            "scenario": {
+              "workflow": "draft",
+              "family": 6,
+              "variant": 2,
+              "faulty": true
+            },
+            "outcome": "inconclusive",
+            "actions": 0,
+            "replayed": null
+          },
+          {
+            "scenario": {
+              "workflow": "hold",
+              "family": 6,
+              "variant": 0,
+              "faulty": false
+            },
+            "outcome": "inconclusive",
+            "actions": 0,
+            "replayed": null
+          },
+          {
+            "scenario": {
+              "workflow": "hold",
+              "family": 6,
+              "variant": 0,
+              "faulty": true
+            },
+            "outcome": "inconclusive",
+            "actions": 0,
+            "replayed": null
+          },
+          {
+            "scenario": {
+              "workflow": "hold",
+              "family": 6,
+              "variant": 1,
+              "faulty": false
+            },
+            "outcome": "inconclusive",
+            "actions": 0,
+            "replayed": null
+          },
+          {
+            "scenario": {
+              "workflow": "hold",
+              "family": 6,
+              "variant": 1,
+              "faulty": true
+            },
+            "outcome": "inconclusive",
+            "actions": 0,
+            "replayed": null
+          },
+          {
+            "scenario": {
+              "workflow": "hold",
+              "family": 6,
+              "variant": 2,
+              "faulty": false
+            },
+            "outcome": "inconclusive",
+            "actions": 0,
+            "replayed": null
+          },
+          {
+            "scenario": {
+              "workflow": "hold",
+              "family": 6,
+              "variant": 2,
+              "faulty": true
+            },
+            "outcome": "inconclusive",
+            "actions": 0,
+            "replayed": null
+          },
+          {
+            "scenario": {
+              "workflow": "quantity",
+              "family": 6,
+              "variant": 0,
+              "faulty": false
+            },
+            "outcome": "inconclusive",
+            "actions": 0,
+            "replayed": null
+          },
+          {
+            "scenario": {
+              "workflow": "quantity",
+              "family": 6,
+              "variant": 0,
+              "faulty": true
+            },
+            "outcome": "inconclusive",
+            "actions": 0,
+            "replayed": null
+          },
+          {
+            "scenario": {
+              "workflow": "quantity",
+              "family": 6,
+              "variant": 1,
+              "faulty": false
+            },
+            "outcome": "inconclusive",
+            "actions": 0,
+            "replayed": null
+          },
+          {
+            "scenario": {
+              "workflow": "quantity",
+              "family": 6,
+              "variant": 1,
+              "faulty": true
+            },
+            "outcome": "inconclusive",
+            "actions": 0,
+            "replayed": null
+          },
+          {
+            "scenario": {
+              "workflow": "quantity",
+              "family": 6,
+              "variant": 2,
+              "faulty": false
+            },
+            "outcome": "inconclusive",
+            "actions": 0,
+            "replayed": null
+          },
+          {
+            "scenario": {
+              "workflow": "quantity",
+              "family": 6,
+              "variant": 2,
+              "faulty": true
+            },
+            "outcome": "inconclusive",
+            "actions": 0,
+            "replayed": null
+          },
+          {
+            "scenario": {
+              "workflow": "validation",
+              "family": 6,
+              "variant": 0,
+              "faulty": false
+            },
+            "outcome": "inconclusive",
+            "actions": 0,
+            "replayed": null
+          },
+          {
+            "scenario": {
+              "workflow": "validation",
+              "family": 6,
+              "variant": 0,
+              "faulty": true
+            },
+            "outcome": "inconclusive",
+            "actions": 0,
+            "replayed": null
+          },
+          {
+            "scenario": {
+              "workflow": "validation",
+              "family": 6,
+              "variant": 1,
+              "faulty": false
+            },
+            "outcome": "inconclusive",
+            "actions": 0,
+            "replayed": null
+          },
+          {
+            "scenario": {
+              "workflow": "validation",
+              "family": 6,
+              "variant": 1,
+              "faulty": true
+            },
+            "outcome": "inconclusive",
+            "actions": 0,
+            "replayed": null
+          },
+          {
+            "scenario": {
+              "workflow": "validation",
+              "family": 6,
+              "variant": 2,
+              "faulty": false
+            },
+            "outcome": "inconclusive",
+            "actions": 0,
+            "replayed": null
+          },
+          {
+            "scenario": {
+              "workflow": "validation",
+              "family": 6,
+              "variant": 2,
+              "faulty": true
+            },
+            "outcome": "inconclusive",
+            "actions": 0,
+            "replayed": null
+          }
+        ]
+      },
+      "rules": {
+        "overall": {
+          "cases": 48,
+          "faulty_cases": 24,
+          "clean_cases": 24,
+          "regressions_detected": 24,
+          "clean_false_reports": 0,
+          "clean_passes": 24,
+          "inconclusive": 0,
+          "replayed_reports": 24,
+          "reports": 24,
+          "mean_actions_to_detection": 3.5
+        },
+        "by_workflow": {
+          "draft": {
+            "cases": 12,
+            "faulty_cases": 6,
+            "clean_cases": 6,
+            "regressions_detected": 6,
+            "clean_false_reports": 0,
+            "clean_passes": 6,
+            "inconclusive": 0,
+            "replayed_reports": 6,
+            "reports": 6,
+            "mean_actions_to_detection": 4
+          },
+          "hold": {
+            "cases": 12,
+            "faulty_cases": 6,
+            "clean_cases": 6,
+            "regressions_detected": 6,
+            "clean_false_reports": 0,
+            "clean_passes": 6,
+            "inconclusive": 0,
+            "replayed_reports": 6,
+            "reports": 6,
+            "mean_actions_to_detection": 4
+          },
+          "quantity": {
+            "cases": 12,
+            "faulty_cases": 6,
+            "clean_cases": 6,
+            "regressions_detected": 6,
+            "clean_false_reports": 0,
+            "clean_passes": 6,
+            "inconclusive": 0,
+            "replayed_reports": 6,
+            "reports": 6,
+            "mean_actions_to_detection": 4
+          },
+          "validation": {
+            "cases": 12,
+            "faulty_cases": 6,
+            "clean_cases": 6,
+            "regressions_detected": 6,
+            "clean_false_reports": 0,
+            "clean_passes": 6,
+            "inconclusive": 0,
+            "replayed_reports": 6,
+            "reports": 6,
+            "mean_actions_to_detection": 2
+          }
+        },
+        "trials": [
+          {
+            "scenario": {
+              "workflow": "draft",
+              "family": 5,
+              "variant": 0,
+              "faulty": false
+            },
+            "outcome": "pass",
+            "actions": 4,
+            "replayed": null
+          },
+          {
+            "scenario": {
+              "workflow": "draft",
+              "family": 5,
+              "variant": 0,
+              "faulty": true
+            },
+            "outcome": "regression",
+            "actions": 4,
+            "replayed": true
+          },
+          {
+            "scenario": {
+              "workflow": "draft",
+              "family": 5,
+              "variant": 1,
+              "faulty": false
+            },
+            "outcome": "pass",
+            "actions": 4,
+            "replayed": null
+          },
+          {
+            "scenario": {
+              "workflow": "draft",
+              "family": 5,
+              "variant": 1,
+              "faulty": true
+            },
+            "outcome": "regression",
+            "actions": 4,
+            "replayed": true
+          },
+          {
+            "scenario": {
+              "workflow": "draft",
+              "family": 5,
+              "variant": 2,
+              "faulty": false
+            },
+            "outcome": "pass",
+            "actions": 4,
+            "replayed": null
+          },
+          {
+            "scenario": {
+              "workflow": "draft",
+              "family": 5,
+              "variant": 2,
+              "faulty": true
+            },
+            "outcome": "regression",
+            "actions": 4,
+            "replayed": true
+          },
+          {
+            "scenario": {
+              "workflow": "hold",
+              "family": 5,
+              "variant": 0,
+              "faulty": false
+            },
+            "outcome": "pass",
+            "actions": 4,
+            "replayed": null
+          },
+          {
+            "scenario": {
+              "workflow": "hold",
+              "family": 5,
+              "variant": 0,
+              "faulty": true
+            },
+            "outcome": "regression",
+            "actions": 4,
+            "replayed": true
+          },
+          {
+            "scenario": {
+              "workflow": "hold",
+              "family": 5,
+              "variant": 1,
+              "faulty": false
+            },
+            "outcome": "pass",
+            "actions": 4,
+            "replayed": null
+          },
+          {
+            "scenario": {
+              "workflow": "hold",
+              "family": 5,
+              "variant": 1,
+              "faulty": true
+            },
+            "outcome": "regression",
+            "actions": 4,
+            "replayed": true
+          },
+          {
+            "scenario": {
+              "workflow": "hold",
+              "family": 5,
+              "variant": 2,
+              "faulty": false
+            },
+            "outcome": "pass",
+            "actions": 4,
+            "replayed": null
+          },
+          {
+            "scenario": {
+              "workflow": "hold",
+              "family": 5,
+              "variant": 2,
+              "faulty": true
+            },
+            "outcome": "regression",
+            "actions": 4,
+            "replayed": true
+          },
+          {
+            "scenario": {
+              "workflow": "quantity",
+              "family": 5,
+              "variant": 0,
+              "faulty": false
+            },
+            "outcome": "pass",
+            "actions": 4,
+            "replayed": null
+          },
+          {
+            "scenario": {
+              "workflow": "quantity",
+              "family": 5,
+              "variant": 0,
+              "faulty": true
+            },
+            "outcome": "regression",
+            "actions": 4,
+            "replayed": true
+          },
+          {
+            "scenario": {
+              "workflow": "quantity",
+              "family": 5,
+              "variant": 1,
+              "faulty": false
+            },
+            "outcome": "pass",
+            "actions": 4,
+            "replayed": null
+          },
+          {
+            "scenario": {
+              "workflow": "quantity",
+              "family": 5,
+              "variant": 1,
+              "faulty": true
+            },
+            "outcome": "regression",
+            "actions": 4,
+            "replayed": true
+          },
+          {
+            "scenario": {
+              "workflow": "quantity",
+              "family": 5,
+              "variant": 2,
+              "faulty": false
+            },
+            "outcome": "pass",
+            "actions": 4,
+            "replayed": null
+          },
+          {
+            "scenario": {
+              "workflow": "quantity",
+              "family": 5,
+              "variant": 2,
+              "faulty": true
+            },
+            "outcome": "regression",
+            "actions": 4,
+            "replayed": true
+          },
+          {
+            "scenario": {
+              "workflow": "validation",
+              "family": 5,
+              "variant": 0,
+              "faulty": false
+            },
+            "outcome": "pass",
+            "actions": 2,
+            "replayed": null
+          },
+          {
+            "scenario": {
+              "workflow": "validation",
+              "family": 5,
+              "variant": 0,
+              "faulty": true
+            },
+            "outcome": "regression",
+            "actions": 2,
+            "replayed": true
+          },
+          {
+            "scenario": {
+              "workflow": "validation",
+              "family": 5,
+              "variant": 1,
+              "faulty": false
+            },
+            "outcome": "pass",
+            "actions": 2,
+            "replayed": null
+          },
+          {
+            "scenario": {
+              "workflow": "validation",
+              "family": 5,
+              "variant": 1,
+              "faulty": true
+            },
+            "outcome": "regression",
+            "actions": 2,
+            "replayed": true
+          },
+          {
+            "scenario": {
+              "workflow": "validation",
+              "family": 5,
+              "variant": 2,
+              "faulty": false
+            },
+            "outcome": "pass",
+            "actions": 2,
+            "replayed": null
+          },
+          {
+            "scenario": {
+              "workflow": "validation",
+              "family": 5,
+              "variant": 2,
+              "faulty": true
+            },
+            "outcome": "regression",
+            "actions": 2,
+            "replayed": true
+          },
+          {
+            "scenario": {
+              "workflow": "draft",
+              "family": 6,
+              "variant": 0,
+              "faulty": false
+            },
+            "outcome": "pass",
+            "actions": 4,
+            "replayed": null
+          },
+          {
+            "scenario": {
+              "workflow": "draft",
+              "family": 6,
+              "variant": 0,
+              "faulty": true
+            },
+            "outcome": "regression",
+            "actions": 4,
+            "replayed": true
+          },
+          {
+            "scenario": {
+              "workflow": "draft",
+              "family": 6,
+              "variant": 1,
+              "faulty": false
+            },
+            "outcome": "pass",
+            "actions": 4,
+            "replayed": null
+          },
+          {
+            "scenario": {
+              "workflow": "draft",
+              "family": 6,
+              "variant": 1,
+              "faulty": true
+            },
+            "outcome": "regression",
+            "actions": 4,
+            "replayed": true
+          },
+          {
+            "scenario": {
+              "workflow": "draft",
+              "family": 6,
+              "variant": 2,
+              "faulty": false
+            },
+            "outcome": "pass",
+            "actions": 4,
+            "replayed": null
+          },
+          {
+            "scenario": {
+              "workflow": "draft",
+              "family": 6,
+              "variant": 2,
+              "faulty": true
+            },
+            "outcome": "regression",
+            "actions": 4,
+            "replayed": true
+          },
+          {
+            "scenario": {
+              "workflow": "hold",
+              "family": 6,
+              "variant": 0,
+              "faulty": false
+            },
+            "outcome": "pass",
+            "actions": 4,
+            "replayed": null
+          },
+          {
+            "scenario": {
+              "workflow": "hold",
+              "family": 6,
+              "variant": 0,
+              "faulty": true
+            },
+            "outcome": "regression",
+            "actions": 4,
+            "replayed": true
+          },
+          {
+            "scenario": {
+              "workflow": "hold",
+              "family": 6,
+              "variant": 1,
+              "faulty": false
+            },
+            "outcome": "pass",
+            "actions": 4,
+            "replayed": null
+          },
+          {
+            "scenario": {
+              "workflow": "hold",
+              "family": 6,
+              "variant": 1,
+              "faulty": true
+            },
+            "outcome": "regression",
+            "actions": 4,
+            "replayed": true
+          },
+          {
+            "scenario": {
+              "workflow": "hold",
+              "family": 6,
+              "variant": 2,
+              "faulty": false
+            },
+            "outcome": "pass",
+            "actions": 4,
+            "replayed": null
+          },
+          {
+            "scenario": {
+              "workflow": "hold",
+              "family": 6,
+              "variant": 2,
+              "faulty": true
+            },
+            "outcome": "regression",
+            "actions": 4,
+            "replayed": true
+          },
+          {
+            "scenario": {
+              "workflow": "quantity",
+              "family": 6,
+              "variant": 0,
+              "faulty": false
+            },
+            "outcome": "pass",
+            "actions": 4,
+            "replayed": null
+          },
+          {
+            "scenario": {
+              "workflow": "quantity",
+              "family": 6,
+              "variant": 0,
+              "faulty": true
+            },
+            "outcome": "regression",
+            "actions": 4,
+            "replayed": true
+          },
+          {
+            "scenario": {
+              "workflow": "quantity",
+              "family": 6,
+              "variant": 1,
+              "faulty": false
+            },
+            "outcome": "pass",
+            "actions": 4,
+            "replayed": null
+          },
+          {
+            "scenario": {
+              "workflow": "quantity",
+              "family": 6,
+              "variant": 1,
+              "faulty": true
+            },
+            "outcome": "regression",
+            "actions": 4,
+            "replayed": true
+          },
+          {
+            "scenario": {
+              "workflow": "quantity",
+              "family": 6,
+              "variant": 2,
+              "faulty": false
+            },
+            "outcome": "pass",
+            "actions": 4,
+            "replayed": null
+          },
+          {
+            "scenario": {
+              "workflow": "quantity",
+              "family": 6,
+              "variant": 2,
+              "faulty": true
+            },
+            "outcome": "regression",
+            "actions": 4,
+            "replayed": true
+          },
+          {
+            "scenario": {
+              "workflow": "validation",
+              "family": 6,
+              "variant": 0,
+              "faulty": false
+            },
+            "outcome": "pass",
+            "actions": 2,
+            "replayed": null
+          },
+          {
+            "scenario": {
+              "workflow": "validation",
+              "family": 6,
+              "variant": 0,
+              "faulty": true
+            },
+            "outcome": "regression",
+            "actions": 2,
+            "replayed": true
+          },
+          {
+            "scenario": {
+              "workflow": "validation",
+              "family": 6,
+              "variant": 1,
+              "faulty": false
+            },
+            "outcome": "pass",
+            "actions": 2,
+            "replayed": null
+          },
+          {
+            "scenario": {
+              "workflow": "validation",
+              "family": 6,
+              "variant": 1,
+              "faulty": true
+            },
+            "outcome": "regression",
+            "actions": 2,
+            "replayed": true
+          },
+          {
+            "scenario": {
+              "workflow": "validation",
+              "family": 6,
+              "variant": 2,
+              "faulty": false
+            },
+            "outcome": "pass",
+            "actions": 2,
+            "replayed": null
+          },
+          {
+            "scenario": {
+              "workflow": "validation",
+              "family": 6,
+              "variant": 2,
+              "faulty": true
+            },
+            "outcome": "regression",
+            "actions": 2,
+            "replayed": true
+          }
+        ]
+      },
+      "neural": {
+        "overall": {
+          "cases": 48,
+          "faulty_cases": 24,
+          "clean_cases": 24,
+          "regressions_detected": 24,
+          "clean_false_reports": 0,
+          "clean_passes": 24,
+          "inconclusive": 0,
+          "replayed_reports": 24,
+          "reports": 24,
+          "mean_actions_to_detection": 3.5833333333333335
+        },
+        "by_workflow": {
+          "draft": {
+            "cases": 12,
+            "faulty_cases": 6,
+            "clean_cases": 6,
+            "regressions_detected": 6,
+            "clean_false_reports": 0,
+            "clean_passes": 6,
+            "inconclusive": 0,
+            "replayed_reports": 6,
+            "reports": 6,
+            "mean_actions_to_detection": 4.333333333333333
+          },
+          "hold": {
+            "cases": 12,
+            "faulty_cases": 6,
+            "clean_cases": 6,
+            "regressions_detected": 6,
+            "clean_false_reports": 0,
+            "clean_passes": 6,
+            "inconclusive": 0,
+            "replayed_reports": 6,
+            "reports": 6,
+            "mean_actions_to_detection": 4
+          },
+          "quantity": {
+            "cases": 12,
+            "faulty_cases": 6,
+            "clean_cases": 6,
+            "regressions_detected": 6,
+            "clean_false_reports": 0,
+            "clean_passes": 6,
+            "inconclusive": 0,
+            "replayed_reports": 6,
+            "reports": 6,
+            "mean_actions_to_detection": 4
+          },
+          "validation": {
+            "cases": 12,
+            "faulty_cases": 6,
+            "clean_cases": 6,
+            "regressions_detected": 6,
+            "clean_false_reports": 0,
+            "clean_passes": 6,
+            "inconclusive": 0,
+            "replayed_reports": 6,
+            "reports": 6,
+            "mean_actions_to_detection": 2
+          }
+        },
+        "trials": [
+          {
+            "scenario": {
+              "workflow": "draft",
+              "family": 5,
+              "variant": 0,
+              "faulty": false
+            },
+            "outcome": "pass",
+            "actions": 4,
+            "replayed": null
+          },
+          {
+            "scenario": {
+              "workflow": "draft",
+              "family": 5,
+              "variant": 0,
+              "faulty": true
+            },
+            "outcome": "regression",
+            "actions": 4,
+            "replayed": true
+          },
+          {
+            "scenario": {
+              "workflow": "draft",
+              "family": 5,
+              "variant": 1,
+              "faulty": false
+            },
+            "outcome": "pass",
+            "actions": 4,
+            "replayed": null
+          },
+          {
+            "scenario": {
+              "workflow": "draft",
+              "family": 5,
+              "variant": 1,
+              "faulty": true
+            },
+            "outcome": "regression",
+            "actions": 4,
+            "replayed": true
+          },
+          {
+            "scenario": {
+              "workflow": "draft",
+              "family": 5,
+              "variant": 2,
+              "faulty": false
+            },
+            "outcome": "pass",
+            "actions": 4,
+            "replayed": null
+          },
+          {
+            "scenario": {
+              "workflow": "draft",
+              "family": 5,
+              "variant": 2,
+              "faulty": true
+            },
+            "outcome": "regression",
+            "actions": 4,
+            "replayed": true
+          },
+          {
+            "scenario": {
+              "workflow": "hold",
+              "family": 5,
+              "variant": 0,
+              "faulty": false
+            },
+            "outcome": "pass",
+            "actions": 4,
+            "replayed": null
+          },
+          {
+            "scenario": {
+              "workflow": "hold",
+              "family": 5,
+              "variant": 0,
+              "faulty": true
+            },
+            "outcome": "regression",
+            "actions": 4,
+            "replayed": true
+          },
+          {
+            "scenario": {
+              "workflow": "hold",
+              "family": 5,
+              "variant": 1,
+              "faulty": false
+            },
+            "outcome": "pass",
+            "actions": 4,
+            "replayed": null
+          },
+          {
+            "scenario": {
+              "workflow": "hold",
+              "family": 5,
+              "variant": 1,
+              "faulty": true
+            },
+            "outcome": "regression",
+            "actions": 4,
+            "replayed": true
+          },
+          {
+            "scenario": {
+              "workflow": "hold",
+              "family": 5,
+              "variant": 2,
+              "faulty": false
+            },
+            "outcome": "pass",
+            "actions": 4,
+            "replayed": null
+          },
+          {
+            "scenario": {
+              "workflow": "hold",
+              "family": 5,
+              "variant": 2,
+              "faulty": true
+            },
+            "outcome": "regression",
+            "actions": 4,
+            "replayed": true
+          },
+          {
+            "scenario": {
+              "workflow": "quantity",
+              "family": 5,
+              "variant": 0,
+              "faulty": false
+            },
+            "outcome": "pass",
+            "actions": 4,
+            "replayed": null
+          },
+          {
+            "scenario": {
+              "workflow": "quantity",
+              "family": 5,
+              "variant": 0,
+              "faulty": true
+            },
+            "outcome": "regression",
+            "actions": 4,
+            "replayed": true
+          },
+          {
+            "scenario": {
+              "workflow": "quantity",
+              "family": 5,
+              "variant": 1,
+              "faulty": false
+            },
+            "outcome": "pass",
+            "actions": 4,
+            "replayed": null
+          },
+          {
+            "scenario": {
+              "workflow": "quantity",
+              "family": 5,
+              "variant": 1,
+              "faulty": true
+            },
+            "outcome": "regression",
+            "actions": 4,
+            "replayed": true
+          },
+          {
+            "scenario": {
+              "workflow": "quantity",
+              "family": 5,
+              "variant": 2,
+              "faulty": false
+            },
+            "outcome": "pass",
+            "actions": 4,
+            "replayed": null
+          },
+          {
+            "scenario": {
+              "workflow": "quantity",
+              "family": 5,
+              "variant": 2,
+              "faulty": true
+            },
+            "outcome": "regression",
+            "actions": 4,
+            "replayed": true
+          },
+          {
+            "scenario": {
+              "workflow": "validation",
+              "family": 5,
+              "variant": 0,
+              "faulty": false
+            },
+            "outcome": "pass",
+            "actions": 2,
+            "replayed": null
+          },
+          {
+            "scenario": {
+              "workflow": "validation",
+              "family": 5,
+              "variant": 0,
+              "faulty": true
+            },
+            "outcome": "regression",
+            "actions": 2,
+            "replayed": true
+          },
+          {
+            "scenario": {
+              "workflow": "validation",
+              "family": 5,
+              "variant": 1,
+              "faulty": false
+            },
+            "outcome": "pass",
+            "actions": 2,
+            "replayed": null
+          },
+          {
+            "scenario": {
+              "workflow": "validation",
+              "family": 5,
+              "variant": 1,
+              "faulty": true
+            },
+            "outcome": "regression",
+            "actions": 2,
+            "replayed": true
+          },
+          {
+            "scenario": {
+              "workflow": "validation",
+              "family": 5,
+              "variant": 2,
+              "faulty": false
+            },
+            "outcome": "pass",
+            "actions": 2,
+            "replayed": null
+          },
+          {
+            "scenario": {
+              "workflow": "validation",
+              "family": 5,
+              "variant": 2,
+              "faulty": true
+            },
+            "outcome": "regression",
+            "actions": 2,
+            "replayed": true
+          },
+          {
+            "scenario": {
+              "workflow": "draft",
+              "family": 6,
+              "variant": 0,
+              "faulty": false
+            },
+            "outcome": "pass",
+            "actions": 5,
+            "replayed": null
+          },
+          {
+            "scenario": {
+              "workflow": "draft",
+              "family": 6,
+              "variant": 0,
+              "faulty": true
+            },
+            "outcome": "regression",
+            "actions": 5,
+            "replayed": true
+          },
+          {
+            "scenario": {
+              "workflow": "draft",
+              "family": 6,
+              "variant": 1,
+              "faulty": false
+            },
+            "outcome": "pass",
+            "actions": 4,
+            "replayed": null
+          },
+          {
+            "scenario": {
+              "workflow": "draft",
+              "family": 6,
+              "variant": 1,
+              "faulty": true
+            },
+            "outcome": "regression",
+            "actions": 4,
+            "replayed": true
+          },
+          {
+            "scenario": {
+              "workflow": "draft",
+              "family": 6,
+              "variant": 2,
+              "faulty": false
+            },
+            "outcome": "pass",
+            "actions": 5,
+            "replayed": null
+          },
+          {
+            "scenario": {
+              "workflow": "draft",
+              "family": 6,
+              "variant": 2,
+              "faulty": true
+            },
+            "outcome": "regression",
+            "actions": 5,
+            "replayed": true
+          },
+          {
+            "scenario": {
+              "workflow": "hold",
+              "family": 6,
+              "variant": 0,
+              "faulty": false
+            },
+            "outcome": "pass",
+            "actions": 4,
+            "replayed": null
+          },
+          {
+            "scenario": {
+              "workflow": "hold",
+              "family": 6,
+              "variant": 0,
+              "faulty": true
+            },
+            "outcome": "regression",
+            "actions": 4,
+            "replayed": true
+          },
+          {
+            "scenario": {
+              "workflow": "hold",
+              "family": 6,
+              "variant": 1,
+              "faulty": false
+            },
+            "outcome": "pass",
+            "actions": 4,
+            "replayed": null
+          },
+          {
+            "scenario": {
+              "workflow": "hold",
+              "family": 6,
+              "variant": 1,
+              "faulty": true
+            },
+            "outcome": "regression",
+            "actions": 4,
+            "replayed": true
+          },
+          {
+            "scenario": {
+              "workflow": "hold",
+              "family": 6,
+              "variant": 2,
+              "faulty": false
+            },
+            "outcome": "pass",
+            "actions": 4,
+            "replayed": null
+          },
+          {
+            "scenario": {
+              "workflow": "hold",
+              "family": 6,
+              "variant": 2,
+              "faulty": true
+            },
+            "outcome": "regression",
+            "actions": 4,
+            "replayed": true
+          },
+          {
+            "scenario": {
+              "workflow": "quantity",
+              "family": 6,
+              "variant": 0,
+              "faulty": false
+            },
+            "outcome": "pass",
+            "actions": 4,
+            "replayed": null
+          },
+          {
+            "scenario": {
+              "workflow": "quantity",
+              "family": 6,
+              "variant": 0,
+              "faulty": true
+            },
+            "outcome": "regression",
+            "actions": 4,
+            "replayed": true
+          },
+          {
+            "scenario": {
+              "workflow": "quantity",
+              "family": 6,
+              "variant": 1,
+              "faulty": false
+            },
+            "outcome": "pass",
+            "actions": 4,
+            "replayed": null
+          },
+          {
+            "scenario": {
+              "workflow": "quantity",
+              "family": 6,
+              "variant": 1,
+              "faulty": true
+            },
+            "outcome": "regression",
+            "actions": 4,
+            "replayed": true
+          },
+          {
+            "scenario": {
+              "workflow": "quantity",
+              "family": 6,
+              "variant": 2,
+              "faulty": false
+            },
+            "outcome": "pass",
+            "actions": 4,
+            "replayed": null
+          },
+          {
+            "scenario": {
+              "workflow": "quantity",
+              "family": 6,
+              "variant": 2,
+              "faulty": true
+            },
+            "outcome": "regression",
+            "actions": 4,
+            "replayed": true
+          },
+          {
+            "scenario": {
+              "workflow": "validation",
+              "family": 6,
+              "variant": 0,
+              "faulty": false
+            },
+            "outcome": "pass",
+            "actions": 2,
+            "replayed": null
+          },
+          {
+            "scenario": {
+              "workflow": "validation",
+              "family": 6,
+              "variant": 0,
+              "faulty": true
+            },
+            "outcome": "regression",
+            "actions": 2,
+            "replayed": true
+          },
+          {
+            "scenario": {
+              "workflow": "validation",
+              "family": 6,
+              "variant": 1,
+              "faulty": false
+            },
+            "outcome": "pass",
+            "actions": 2,
+            "replayed": null
+          },
+          {
+            "scenario": {
+              "workflow": "validation",
+              "family": 6,
+              "variant": 1,
+              "faulty": true
+            },
+            "outcome": "regression",
+            "actions": 2,
+            "replayed": true
+          },
+          {
+            "scenario": {
+              "workflow": "validation",
+              "family": 6,
+              "variant": 2,
+              "faulty": false
+            },
+            "outcome": "pass",
+            "actions": 2,
+            "replayed": null
+          },
+          {
+            "scenario": {
+              "workflow": "validation",
+              "family": 6,
+              "variant": 2,
+              "faulty": true
+            },
+            "outcome": "regression",
+            "actions": 2,
+            "replayed": true
+          }
+        ]
+      }
+    }
+  },
+  "model_sha256": "44955e8288481c9c0080d9940031b9b928b18b7de8b17974ff19a678bfb064e1",
+  "backend": "simulator"
+}

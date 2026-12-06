@@ -1,0 +1,108 @@
+{
+  "backend": "simulator",
+  "learning_rate": 0.02,
+  "training_decisions": 280,
+  "validation_decisions": 70,
+  "seeds": [
+    {
+      "seed": 7,
+      "validation_loss": 9.37108870857628e-06,
+      "epoch": 45,
+      "validation_top1": 1.0,
+      "held_out": {
+        "4": {
+          "cases": 48,
+          "faulty_cases": 24,
+          "clean_cases": 24,
+          "regressions_detected": 22,
+          "clean_false_reports": 0,
+          "clean_passes": 22,
+          "inconclusive": 4,
+          "replayed_reports": 22,
+          "reports": 22,
+          "mean_actions_to_detection": 3.4545454545454546
+        },
+        "8": {
+          "cases": 48,
+          "faulty_cases": 24,
+          "clean_cases": 24,
+          "regressions_detected": 24,
+          "clean_false_reports": 0,
+          "clean_passes": 24,
+          "inconclusive": 0,
+          "replayed_reports": 24,
+          "reports": 24,
+          "mean_actions_to_detection": 3.5833333333333335
+        }
+      }
+    },
+    {
+      "seed": 42,
+      "validation_loss": 1.4473153896688018e-05,
+      "epoch": 45,
+      "validation_top1": 1.0,
+      "held_out": {
+        "4": {
+          "cases": 48,
+          "faulty_cases": 24,
+          "clean_cases": 24,
+          "regressions_detected": 22,
+          "clean_false_reports": 0,
+          "clean_passes": 22,
+          "inconclusive": 4,
+          "replayed_reports": 22,
+          "reports": 22,
+          "mean_actions_to_detection": 3.4545454545454546
+        },
+        "8": {
+          "cases": 48,
+          "faulty_cases": 24,
+          "clean_cases": 24,
+          "regressions_detected": 24,
+          "clean_false_reports": 0,
+          "clean_passes": 24,
+          "inconclusive": 0,
+          "replayed_reports": 24,
+          "reports": 24,
+          "mean_actions_to_detection": 3.5833333333333335
+        }
+      }
+    },
+    {
+      "seed": 89,
+      "validation_loss": 1.078809054888552e-05,
+      "epoch": 45,
+      "validation_top1": 1.0,
+      "held_out": {
+        "4": {
+          "cases": 48,
+          "faulty_cases": 24,
+          "clean_cases": 24,
+          "regressions_detected": 22,
+          "clean_false_reports": 0,
+          "clean_passes": 22,
+          "inconclusive": 4,
+          "replayed_reports": 22,
+          "reports": 22,
+          "mean_actions_to_detection": 3.4545454545454546
+        },
+        "8": {
+          "cases": 48,
+          "faulty_cases": 24,
+          "clean_cases": 24,
+          "regressions_detected": 24,
+          "clean_false_reports": 0,
+          "clean_passes": 24,
+          "inconclusive": 0,
+          "replayed_reports": 24,
+          "reports": 24,
+          "mean_actions_to_detection": 3.5833333333333335
+        }
+      }
+    }
+  ],
+  "mean_detection_rate": {
+    "4": 0.9166666666666666,
+    "8": 1.0
+  }
+}

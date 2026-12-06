@@ -1,0 +1,118 @@
+{
+  "train": {
+    "decisions": 280,
+    "candidates": 1020,
+    "candidates_per_decision": {
+      "1": 60,
+      "4": 140,
+      "5": 80
+    },
+    "screen_counts": {
+      "draft-editor": 60,
+      "draft-saved": 20,
+      "hold-editor": 40,
+      "order-detail": 40,
+      "orders": 80,
+      "quantity-editor": 40
+    },
+    "expert_mean": {
+      "Exact token overlap": 1.4642857142857142,
+      "Normalized token overlap": 1.5357142857142858,
+      "Order action section": 1.0,
+      "Matching action type": 1.0,
+      "Label token count": 1.7321428571428572,
+      "Existing field value": 0.0,
+      "Normalized label coverage": 0.9375
+    },
+    "other_mean": {
+      "Exact token overlap": 0.032432432432432434,
+      "Normalized token overlap": 0.032432432432432434,
+      "Order action section": 0.21621621621621623,
+      "Matching action type": 1.0,
+      "Label token count": 2.0702702702702704,
+      "Existing field value": 0.0,
+      "Normalized label coverage": 0.016216216216216217
+    },
+    "feature_correlations": {
+      "Normalized token overlap / Exact token overlap": 0.9823153230386662,
+      "Order action section / Exact token overlap": 0.6240819732104129,
+      "Order action section / Normalized token overlap": 0.6301245721805661,
+      "Matching action type / Exact token overlap": null,
+      "Matching action type / Normalized token overlap": null,
+      "Matching action type / Order action section": null,
+      "Label token count / Exact token overlap": -0.09307769819587934,
+      "Label token count / Normalized token overlap": -0.08841178938834085,
+      "Label token count / Order action section": -0.4791115597733406,
+      "Label token count / Matching action type": null,
+      "Existing field value / Exact token overlap": null,
+      "Existing field value / Normalized token overlap": null,
+      "Existing field value / Order action section": null,
+      "Existing field value / Matching action type": null,
+      "Existing field value / Label token count": null,
+      "Normalized label coverage / Exact token overlap": 0.9147377001257628,
+      "Normalized label coverage / Normalized token overlap": 0.924443425887257,
+      "Normalized label coverage / Order action section": 0.6691526369779396,
+      "Normalized label coverage / Matching action type": null,
+      "Normalized label coverage / Label token count": -0.30240844576503034,
+      "Normalized label coverage / Existing field value": null
+    }
+  },
+  "validation": {
+    "decisions": 70,
+    "candidates": 255,
+    "candidates_per_decision": {
+      "1": 15,
+      "4": 35,
+      "5": 20
+    },
+    "screen_counts": {
+      "draft-editor": 15,
+      "draft-saved": 5,
+      "hold-editor": 10,
+      "order-detail": 10,
+      "orders": 20,
+      "quantity-editor": 10
+    },
+    "expert_mean": {
+      "Exact token overlap": 1.4285714285714286,
+      "Normalized token overlap": 1.5714285714285714,
+      "Order action section": 1.0,
+      "Matching action type": 1.0,
+      "Label token count": 2.142857142857143,
+      "Existing field value": 0.0,
+      "Normalized label coverage": 0.7857142857142857
+    },
+    "other_mean": {
+      "Exact token overlap": 0.032432432432432434,
+      "Normalized token overlap": 0.032432432432432434,
+      "Order action section": 0.21621621621621623,
+      "Matching action type": 1.0,
+      "Label token count": 2.1783783783783783,
+      "Existing field value": 0.0,
+      "Normalized label coverage": 0.016216216216216217
+    },
+    "feature_correlations": {
+      "Normalized token overlap / Exact token overlap": 0.9668896979267574,
+      "Order action section / Exact token overlap": 0.6214661082554914,
+      "Order action section / Normalized token overlap": 0.6334873904153369,
+      "Matching action type / Exact token overlap": null,
+      "Matching action type / Normalized token overlap": null,
+      "Matching action type / Order action section": null,
+      "Label token count / Exact token overlap": 0.023738116587900083,
+      "Label token count / Normalized token overlap": 0.10757321617876359,
+      "Label token count / Order action section": -0.13330959806219606,
+      "Label token count / Matching action type": null,
+      "Existing field value / Exact token overlap": null,
+      "Existing field value / Normalized token overlap": null,
+      "Existing field value / Order action section": null,
+      "Existing field value / Matching action type": null,
+      "Existing field value / Label token count": null,
+      "Normalized label coverage / Exact token overlap": 0.9272980418140297,
+      "Normalized label coverage / Normalized token overlap": 0.941199334459782,
+      "Normalized label coverage / Order action section": 0.6409899756838341,
+      "Normalized label coverage / Matching action type": null,
+      "Normalized label coverage / Label token count": -0.09968804209075095,
+      "Normalized label coverage / Existing field value": null
+    }
+  }
+}
